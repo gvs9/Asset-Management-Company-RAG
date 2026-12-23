@@ -40,7 +40,7 @@ Here is the parsed and cleaned data extracted from the scraped URLs for your rev
 
 ## Navi Aggressive Hybrid Fund
 - **URL:** https://groww.in/mutual-funds/navi-aggressive-hybrid-fund-direct-growth
-- **Expense Ratio:** 0.67%
+- **Expense Ratio:** 0.66%
 - **Exit Load:** A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.
 - **Minimum SIP:** ₹100
 - **Fund Size (AUM):** ₹120.96 Cr
